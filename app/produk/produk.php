@@ -1,4 +1,4 @@
-<?php
+<?php namespace app\produk;
 
 abstract class produk {
     protected $judul, 
@@ -13,43 +13,7 @@ abstract class produk {
         $this->penerbit = $penerbit; 
         $this->harga = $harga;
     }
-
-    // judul
-    public function setJudul($judul) {
-        if (!is_string($judul)) {
-            throw new Exception("Judul harus string", 1);
-        }
-        return $this->judul = $judul;
-    }
-
-    public function getJudul() {
-        return $this->judul;
-    }
-
-    // penulis
-    public function setPenulis($penulis) {
-        if (!is_string($penulis)) {
-            throw new Exception("penulis harus string", 1);
-        }
-        return $this->penulis = $penulis;
-    }
-
-    public function getPenulis() {
-        return $this->penulis;
-    }
-
-    // penerbit
-    public function setPenerbit($penerbit) {
-        if (!is_string($penerbit)) {
-            throw new Exception("penerbit harus string", 1);
-        }
-        return $this->penerbit = $penerbit;
-    }
-
-    public function getPenerbit() {
-        return $this->penerbit;
-    }
-
+    
     // harga
     public function setDiskon($diskon) {
         $this->diskon = $diskon;

@@ -1,4 +1,4 @@
-<?php
+<?php namespace app\produk;
 
 class game extends produk implements detailProduk{
     public $play;

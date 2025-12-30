@@ -1,4 +1,4 @@
-<?php
+<?php namespace app\produk;
 
 class getInfoLengkap {
     public $daftarProduk = array();

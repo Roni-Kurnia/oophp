@@ -1,4 +1,4 @@
-<?php
+<?php namespace app\produk;
 
 class komik extends produk implements detailProduk{
     public $jmlHalaman;
